@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "Sentry": {
+      "url": "https://mcp.sentry.dev/mcp/hontorio/javascript-nextjs",
+      "type": "http"
+    }
+  }
+}
