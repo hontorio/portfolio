@@ -6,7 +6,7 @@ import { CanvasRevealEffect } from "@/components/ui/CanvsRevealEffect";
 
 const Approach = () => {
   return (
-    <section className="w-full py-20 bg-gray-900">
+    <section className="w-full py-20 bg-gray-900 mb-20">
       <h1 className="heading">
         My <span className="text-blue-500">
             Approach
