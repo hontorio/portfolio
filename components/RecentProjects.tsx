@@ -8,7 +8,7 @@ const RecentProjects = () => {
     <div className='py-20' id = 'projects'>
         <h1 className='heading'>
             A selection of recent project {''}
-           <span className='text-blue'>Recent Projects</span>
+           <span className='text-blue-500'>Recent Projects</span>
         </h1>
 
         {/* div containing projects */}
@@ -49,7 +49,7 @@ const RecentProjects = () => {
                             </div>
 
                             <div className="flex justify-center items-center">
-                                <p className="flex lg:text-xl md:text-xs text-sm text-blue">Check Live site</p>
+                                <p className="flex lg:text-xl md:text-xs text-sm text-blue-500">Check Live site</p>
                                 <FaLocationArrow className="ms-3" color="#CBACF9"/>
                             </div>
                         </div> 
