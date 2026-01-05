@@ -7,7 +7,7 @@ const Experience = () => {
     <div className='py-20' id = 'workExperience'>
         <h1 className='heading'>
             My 
-           <span className='text-blue-500'>Work Experience</span>
+           <span className='text-blue-500'> Work Experience</span>
         </h1>
 
         {/* div containing projects */}
