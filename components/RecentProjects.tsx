@@ -5,7 +5,7 @@ import { FaLocationArrow } from 'react-icons/fa6'
 
 const RecentProjects = () => {
   return (
-    <div className='py-20' id = 'projects'>
+    <div className='py-20 mt-32' id = 'projects'>
         <h1 className='heading'>
             A selection of recent project {''}
            <span className='text-blue-500'>Recent Projects</span>

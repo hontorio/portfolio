@@ -18,7 +18,7 @@ const Approach = () => {
         icon={<AceternityIcon order = "Phase 1" />}
         description = "I start by understanding the your needs and goals, then create a detailed plan to achieve them. Ofcourse I'll need your help to make it happen. We'll discuss details like site structure, navigation, and content requirments.">
           <CanvasRevealEffect
-            animationSpeed={2.8}
+            animationSpeed={3}
             containerClassName="bg-emerald-900 rounded-3xl overflow-hidden"
           />
         </Card>
@@ -28,7 +28,7 @@ const Approach = () => {
         description = "Once we agree on the plan, I'll begin development. From sketches and flowcharts to implementation strategies, keeping you updated on progress."
         >
           <CanvasRevealEffect
-            animationSpeed={2.8}
+            animationSpeed={3}
             containerClassName="bg-pink-900 rounded-3xl overflow-hidden"
             colors={[
               [255, 166, 158],
@@ -45,7 +45,7 @@ const Approach = () => {
         description = "This is where magic happens! I implement the final design and dive into coding ensuring everything functions as intended, and then deploy it for you to use."
         >
           <CanvasRevealEffect
-            animationSpeed={2.8}
+            animationSpeed={3}
             containerClassName="bg-sky-600"
             colors={[[125, 211, 252]]}
           />
