@@ -6,7 +6,7 @@ import { CanvasRevealEffect } from "@/components/ui/CanvsRevealEffect";
 
 const Approach = () => {
   return (
-    <section className="w-full py-20 bg-gray-900 mb-20">
+    <section className="w-full py-20 mb-20">
       <h1 className="heading">
         My <span className="text-blue-500">
             Approach
@@ -18,7 +18,7 @@ const Approach = () => {
         icon={<AceternityIcon order = "Phase 1" />}
         description = "I start by understanding the your needs and goals, then create a detailed plan to achieve them. Ofcourse I'll need your help to make it happen. We'll discuss details like site structure, navigation, and content requirments.">
           <CanvasRevealEffect
-            animationSpeed={5.1}
+            animationSpeed={2.8}
             containerClassName="bg-emerald-900 rounded-3xl overflow-hidden"
           />
         </Card>
@@ -28,7 +28,7 @@ const Approach = () => {
         description = "Once we agree on the plan, I'll begin development. From sketches and flowcharts to implementation strategies, keeping you updated on progress."
         >
           <CanvasRevealEffect
-            animationSpeed={3}
+            animationSpeed={2.8}
             containerClassName="bg-pink-900 rounded-3xl overflow-hidden"
             colors={[
               [255, 166, 158],
@@ -45,7 +45,7 @@ const Approach = () => {
         description = "This is where magic happens! I implement the final design and dive into coding ensuring everything functions as intended, and then deploy it for you to use."
         >
           <CanvasRevealEffect
-            animationSpeed={3}
+            animationSpeed={2.8}
             containerClassName="bg-sky-600"
             colors={[[125, 211, 252]]}
           />
@@ -71,7 +71,7 @@ const Card = ({
     <div
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className="border border-black/20 group/canvas-card flex items-center justify-center dark:border-white/20  max-w-sm w-full mx-auto p-4 relative lg:h-140 h-120 rounded-3xl"
+      className="border border-white/20 group/canvas-card flex items-center justify-center max-w-sm w-full mx-auto p-4 relative lg:h-140 h-120 rounded-3xl"
     >
       <Icon className="absolute h-6 w-6 -top-3 -left-3 dark:text-white text-black" />
       <Icon className="absolute h-6 w-6 -bottom-3 -left-3 dark:text-white text-black" />

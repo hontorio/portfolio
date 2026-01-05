@@ -40,7 +40,7 @@ const Hero = () => {
           />
 
           <p className='text-center md:tracking-wider mb-4 md:text-lg lg:text-2xl'>
-            Hi! I&apos;m Paul, a Frontend Developer
+            Hi! I&apos;m Paul, a Software Engineer
           </p>
 
           <a href="#about">
