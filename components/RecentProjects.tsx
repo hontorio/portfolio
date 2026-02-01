@@ -7,7 +7,7 @@ const RecentProjects = () => {
   return (
     <div className='py-20 mt-32' id = 'projects'>
         <h1 className='heading'>
-            A selection of recent project {''}
+            A selection of {''}
            <span className='text-blue-500'>Recent Projects</span>
         </h1>
 
