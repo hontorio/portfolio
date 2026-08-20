@@ -34,9 +34,8 @@ const Footer = () => {
           {socialMedia.map((profile) => (
             <div
               key={profile.id}
-              className="w-10 h-10 cursor-pointer flex justify-center items-center backdrop-filter backdrop-blur-lg saturate-180 bg-opacity-75 bg-black rounded-lg border border-gray-700"
-            >
-              <img src={profile.img} alt="icons" width={20} height={20} />
+              className="w-10 h-10 cursor-pointer flex justify-center items-center backdrop-filter backdrop-blur-lg saturate-180 bg-opacity-75 bg-black rounded-lg border border-gray-700">
+                <img src={profile.img} alt="icons" width={20} height={20} />
             </div>
           ))}
         </div>
